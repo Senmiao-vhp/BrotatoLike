@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea567e2f2d0ef664f87232e59bb56b41, type: 3}
+  m_Name: EnemyData_Melee_Bruiser
+  m_EditorClassIdentifier: 
+  enemyName: MeleeBruiser
+  enemySprite: {fileID: 21300000, guid: 91ffa359ef748134fab58f45fa448244, type: 3}
+  enemyColor: {r: 1, g: 1, b: 1, a: 1}
+  maxHealth: 30
+  damage: 11
+  moveSpeed: 1.45
+  attackCooldown: 1.25
+  archetype: 0
+  rangedAttackRange: 5.5
+  rangedProjectileSpeed: 9
+  projectileSprite: {fileID: 0}
+  projectileColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+  projectileScale: 0.4
+  allowMoveSpeedScaling: 0
+  behaviorKind: 1
+  visualScale: 1.12
+  hpMultiplier: 1.25
+  damageMultiplier: 1.08
+  moveSpeedMultiplier: 0.78
+  attackCooldownMultiplier: 1.12
+  armorFlat: 3
+  experienceReward: 3
+  healDropChanceMultiplier: 1.15

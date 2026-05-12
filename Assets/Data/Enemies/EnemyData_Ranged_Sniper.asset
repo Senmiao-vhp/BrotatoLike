@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea567e2f2d0ef664f87232e59bb56b41, type: 3}
+  m_Name: EnemyData_Ranged_Sniper
+  m_EditorClassIdentifier: 
+  enemyName: RangedSniper
+  enemySprite: {fileID: 21300000, guid: d158bcabe90d964499aadf38b51c0585, type: 3}
+  enemyColor: {r: 1, g: 1, b: 1, a: 1}
+  maxHealth: 14
+  damage: 12
+  moveSpeed: 1.35
+  attackCooldown: 1.55
+  archetype: 1
+  rangedAttackRange: 8.2
+  rangedProjectileSpeed: 11.5
+  projectileSprite: {fileID: 0}
+  projectileColor: {r: 0.55, g: 0.95, b: 1, a: 1}
+  projectileScale: 0.48
+  allowMoveSpeedScaling: 0
+  behaviorKind: 5
+  visualScale: 1.05
+  hpMultiplier: 0.95
+  damageMultiplier: 1.18
+  moveSpeedMultiplier: 0.92
+  attackCooldownMultiplier: 1.08
+  armorFlat: 0
+  experienceReward: 3
+  healDropChanceMultiplier: 0.85

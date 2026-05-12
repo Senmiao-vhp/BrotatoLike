@@ -1,0 +1,61 @@
+# Unity（github/gitignore Unity 模板节选 + 常用补充）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Mono auto-generated — 按需取消注释以下行以追踪 .csproj
+#/[Aa]ssets/Plugins/**/*.csproj.meta
+*.csproj
+*.sln
+
+# Rider / IDE
+.idea/
+[Rr]ider/
+Assets/Plugins/Editor/JetBrains*
+
+.vs/
+
+# Gradle（Android）
+.gradle/
+
+*.user
+*.unityproj
+*.suo
+*.tmp
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+ExportedObj/
+.consulo/
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Addressables / StreamingAssets aa
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Crashlytics
+crashlytics-build.properties
+
+# OS / 临时
+[Dd]esktop.ini
+[Tt]humbs.db
+.DS_Store
+*.bak
